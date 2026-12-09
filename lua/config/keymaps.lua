@@ -21,6 +21,11 @@ vim.keymap.set("n", "[g", function()
 	vim.diagnostic.jump({ count = -1 })
 end, { silent = true, desc = "Prev diagnostic" })
 
+-- AI Tools
+require("which-key").add({
+	{ "<leader>aa", group = "Claude Code" },
+	{ "<leader>ac", group = "Charm Crush" },
+})
 -- Open Claude Code in right split
 vim.keymap.set("n", "<leader>aac", function()
 	vim.cmd("vsplit")
